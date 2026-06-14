@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetAmigo - Centro Estético e Veterinário</title>
+    <!-- Google Fonts para uma tipografia moderna e acolhedora -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Cabeçalho / Menu de Navegação -->
+    <header class="main-header">
+        <div class="header-container">
+            <h1 class="logo" id="logo-pet">Pet<span>Amigo</span> 🐾</h1>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção de Destaque (Hero) -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text">
+                <span class="badge">O cuidado que eles merecem</span>
+                <h2>Seu pet em um verdadeiro espaço de amor e bem-estar</h2>
+                <p>Oferecemos serviços especializados de banho, tosa, consultas veterinárias e mimos exclusivos para o seu melhor amigo de quatro patas.</p>
+                <div class="hero-ctas">
+                    <a href="#contato" class="btn btn-primary">Agendar Horário</a>
+                    <a href="#servicos" class="btn btn-secondary">Ver Serviços</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-bg-shape"></div>
+                <!-- Elemento sobreposto conforme requisito do desafio -->
+                <div class="pet-badge-overlay">100% Amor</div>
+                <!-- Imagem substituta usando SVG inline estilizado de um pet para garantir renderização perfeita -->
+                <svg class="pet-hero-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="100" cy="100" r="80" fill="#ffb703"/>
+                    <text x="50%" y="55%" font-family="'Fredoka'" font-size="70" text-anchor="middle" fill="#fff">🐶</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Nós com Indicadores -->
+    <section id="sobre" class="about-section">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>Nossa História e Proposta</h2>
+                    <p>Fundado com o propósito de transformar a experiência de cuidado animal, o <strong>PetAmigo</strong> combina infraestrutura moderna, profissionais apaixonados e técnicas humanizadas para que o seu pet se sinta em casa.</p>
+                    <p>Acreditamos em um atendimento livre de estresse, focado na saúde física e na felicidade de cada cão e gato que passa pelas nossas portas.</p>
+                </div>
+                <!-- Indicadores quantitativos exigidos no item 3 da solicitação -->
+                <div class="indicators-box">
+                    <div class="indicator-card">
+                        <h3>+5.000</h3>
+                        <p>Pets Atendidos</p>
+                    </div>
+                    <div class="indicator-card">
+                        <h3>8+</h3>
+                        <p>Anos de Experiência</p>
+                    </div>
+                    <div class="indicator-card">
+                        <h3>100%</h3>
+                        <p>Tutores Felizes</p>
+                    </div>
+                    <div class="indicator-card">
+                        <h3>15</h3>
+                        <p>Especialistas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="services-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Nossos Serviços Especializados</h2>
+                <p>Cuidado integral com profissionais qualificados e muito carinho.</p>
+            </div>
+            
+            <!-- Cards de Serviços usando Flexbox/Grid e aspect-ratio -->
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <span class="service-icon">🧼</span>
+                    </div>
+                    <h3>Banho & Tosa</h3>
+                    <p>Higienização completa, hidratação de pelagem, corte de unhas e limpeza de ouvidos com produtos premium hipoalergênicos.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <span class="service-icon">🩺</span>
+                    </div>
+                    <h3>Consultas Clínicas</h3>
+                    <p>Atendimento veterinário preventivo, aplicação de vacinas importadas, exames laboratoriais e acompanhamento dedicado.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <span class="service-icon">🧸</span>
+                    </div>
+                    <h3>Pet Shop & Mimos</h3>
+                    <p>Uma seleção exclusiva de brinquedos interativos, acessórios confortáveis, rações super premium e petiscos saudáveis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato e Validação -->
+    <section id="contato" class="contact-section">
+        <div class="section-container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Fale Conosco</h2>
+                    <p>Tem alguma dúvida ou deseja agendar um serviço? Preencha o formulário e nossa equipe responderá em minutos!</p>
+                    <div class="contact-details">
+                        <p>📍 Av. Central, 1234 - Florianópolis, SC</p>
+                        <p>📞 (48) 99999-0000</p>
+                        <p>📧 contato@petamigo.com.br</p>
+                    </div>
+                </div>
+                
+                <!-- Formulário com validação básica nativa e estendida por JS -->
+                <div class="contact-form-container">
+                    <form id="pet-contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="nome">Seu Nome *</label>
+                            <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo">
+                            <span class="error-message" id="error-nome">O nome é obrigatório.</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Seu E-mail *</label>
+                            <input type="email" id="email" name="email" required placeholder="exemplo@email.com">
+                            <span class="error-message" id="error-email">Insira um formato de e-mail válido.</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="servico-interesse">Serviço de Interesse</label>
+                            <select id="servico-interesse" name="servico">
+                                <option value="banho-tosa">Banho & Tosa</option>
+                                <option value="consulta">Consulta Veterinária</option>
+                                <option value="outro">Outros Assuntos</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem *</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Conte-nos sobre o seu pet..."></textarea>
+                            <span class="error-message" id="error-mensagem">Por favor, escreva uma mensagem.</span>
+                        </div>
+
+                        <label class="newsletter-checkbox">
+                            <input type="checkbox" name="newsletter" checked> Quero receber dicas e promoções exclusivas para o meu pet.
+                        </label>
+                        
+                        <button type="submit" class="btn btn-submit">Enviar Solicitação</button>
+                    </form>
+                    <div id="success-alert" class="success-box">
+                        🎉 Sucesso! Mensagem enviada. Prepare-se para uma chuva de carinho!
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 PetAmigo Centro Estético. Todos os direitos reservados.</p>
+            <p>Desenvolvido por Fabiano Henrique Kock | Desafio Extra SCTEC</p>
+        </div>
+    </footer>
+
+</body>
+</html>
